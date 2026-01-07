@@ -1,0 +1,1817 @@
+{
+  "navbar": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "gallery": "Gallery",
+    "tech": "Tech",
+    "whyUs": "Why Us",
+    "training": "Training",
+    "blog": "Blog",
+    "team": "Team",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "forInformationSystems": "for Information Systems"
+  },
+  "hero": {
+    "badge": "Precision Systems",
+    "title": "GeoInformatics for",
+    "titleHighlight": "Information Systems",
+    "description": "Empowering organizations with high-fidelity spatial intelligence. We integrate",
+    "remoteSensing": "Remote Sensing",
+    "and": "and",
+    "gisFrameworks": "GIS frameworks",
+    "toDrive": "to drive global decision-making.",
+    "capability1Title": "Strategic Spatial Analysis",
+    "capability1Desc": "Data-driven insights for urban planning and resource management.",
+    "capability2Title": "Enterprise Web GIS",
+    "capability2Desc": "Secure, scalable cloud infrastructures for interactive mapping.",
+    "capability3Title": "Advanced Remote Sensing",
+    "capability3Desc": "Satellite imagery processing with high spectral accuracy.",
+    "launchSystem": "Launch System",
+    "portfolio": "Portfolio"
+  },
+  "services": {
+    "pageTitle": "Engineering the Future of Location",
+    "pageSubtitle": "Our Core",
+    "pageSubtitleHighlight": "Capabilities",
+    "pageDescription": "From deep space imagery to centimeter-accurate ground surveys, we deliver the precision your project demands.",
+    "focusArea": "Focus Area",
+    "launchTechnicalBrief": "Launch Technical Brief",
+    "solutionCapabilities": "Solution Capabilities",
+    "techStack": "Tech Stack",
+    "implementationProcess": "Implementation Process",
+    "businessROI": "Business ROI",
+    "requestTechnicalProposal": "Request Technical Proposal",
+    "closeBrief": "Close Brief",
+    "items": {
+      "enterpriseGis": {
+        "title": "Enterprise GIS & Web Mapping",
+        "subtitle": "Scalable Geospatial Ecosystems",
+        "description": "Designing and deploying large-scale Spatial Data Infrastructures (SDI) for government and corporate sectors.",
+        "extendedContent": "We specialize in building highly available GIS environments that integrate seamlessly with your existing IT infrastructure. From geodatabase design to custom web-based dashboards.",
+        "features": ["Automated ETL Pipelines", "Custom Web GIS Widgets", "Network & Routing Analysis", "OGC Standards Compliance", "Real-time Geofencing", "Role-based Access Control"],
+        "process": ["System Audit", "Database Schema Design", "Security Hardening", "Deployment"],
+        "businessValue": "Reduces cross-departmental data silos and improves operational efficiency by 40%."
+      },
+      "remoteSensing": {
+        "title": "Remote Sensing & AI Analytics",
+        "subtitle": "Next-Gen Earth Observation",
+        "description": "Harnessing satellite imagery and AI to extract actionable insights from earth observation data.",
+        "extendedContent": "Our AI-driven remote sensing pipeline automates the detection of illegal land use and agricultural health. We process multi-spectral and SAR data to provide clarity.",
+        "features": ["Automated Change Detection", "LULC Classification", "Vegetation Indexing (NDVI)", "Urban Heat Island Analysis", "Disaster Impact Assessment"],
+        "process": ["Image Acquisition", "Radiometric Correction", "AI Model Training", "Insight Reporting"],
+        "businessValue": "Enables proactive monitoring of wide-area assets without field visits."
+      },
+      "droneMapping": {
+        "title": "Precision Drone Mapping",
+        "subtitle": "High-Resolution Surveying",
+        "description": "Centimeter-level accuracy aerial surveying for engineering, construction, and volumetric analysis.",
+        "extendedContent": "We provide high-density 3D point clouds and orthomosaics. Our drone services are integrated with RTK/PPK technology for surveying-grade results.",
+        "features": ["Stockpile Volumetric Reports", "Digital Elevation Models (DEM)", "As-Built vs. Design Comparison", "Precision Topography", "3D Building Reconstruction"],
+        "process": ["Flight Mission Planning", "GCP Establishment", "Data Processing", "QA/QC Validation"],
+        "businessValue": "Delivers surveying data 15x faster than traditional land surveying methods."
+      },
+      "digitalTwins": {
+        "title": "3D Digital Twins",
+        "subtitle": "Smart City Simulations",
+        "description": "Developing immersive, data-rich 3D replicas of urban environments for simulation and management.",
+        "extendedContent": "By bridging GIS and BIM, we create interactive 3D environments where you can visualize real-time IoT sensor data and simulate traffic patterns.",
+        "features": ["Real-time IoT Visuals", "Urban Growth Simulation", "BIM-GIS Integration", "Shadow & Solar Analysis", "Virtual Reality (VR) Tours"],
+        "process": ["Reality Capture", "Semantic Modeling", "Data Integration", "Interactive UX"],
+        "businessValue": "Enhances stakeholder communication and reduces urban planning errors."
+      },
+      "dataEngineering": {
+        "title": "Spatial Data Engineering",
+        "subtitle": "Optimized Geo-Pipelines",
+        "description": "Optimizing the lifecycle of geospatial data from collection to high-speed delivery.",
+        "extendedContent": "Massive spatial datasets require specialized storage strategies. We build automated cleaning and migration pipelines optimized for performance.",
+        "features": ["Database Architecture", "Automated Cleaning Scripts", "Cloud Data Migration", "Geo-API Customization", "Legacy Data Conversion"],
+        "process": ["Schema Profiling", "ETL Development", "Performance Tuning", "Automation"],
+        "businessValue": "Guarantees 100% data integrity and eliminates manual processing bottlenecks."
+      },
+      "businessIntelligence": {
+        "title": "Location Intelligence",
+        "subtitle": "Spatial Strategy & BI",
+        "description": "Turning location data into market-leading strategy through advanced spatial analytics.",
+        "extendedContent": "We use spatial modeling and demographic data to answer complex business questions like optimal site selection and trade area analysis.",
+        "features": ["Optimal Site Selection", "Trade Area Analysis", "Supply Chain Mapping", "Customer Density Heatmaps", "Competitor Proximity Studies"],
+        "process": ["Question Definition", "Data Enrichment", "Spatial Modeling", "Dashboarding"],
+        "businessValue": "Empowers executive teams with visual evidence for site-selection and expansion."
+      }
+    }
+  },
+
+  "gallery": {
+    "strategicRepository": "Strategic Project Repository",
+    "spatial": "Spatial",
+    "intelligence": "Intelligence",
+    "index": "Index",
+    "portfolioDescription": "A comprehensive showcase of our national and regional projects, where precise spatial data meets engineering innovation to drive global decision-making.",
+    "transport": "Transport & Infrastructure",
+    "environment": "Environment & Sustainability",
+    "private": "Private Sector",
+    "nuca": "Urban Communities (NUCA)",
+    "deployments": "Deployments",
+    "fullSpecs": "Full Specs",
+    "caseStudyAnalysis": "Case Study Analysis",
+    "deploymentPhaseReport": "Deployment Phase Report",
+    "architecture": "Architecture",
+    "category": "Category",
+    "strategicOutcome": "Strategic Outcome",
+    "returnToGallery": "Return to Gallery",
+    "items": {
+      "elDabaa": {
+        "title": "El-Dabaa Axis",
+        "description": "Enterprise GIS consultancy covering land use planning, spatial models, and Web GIS.",
+        "extra": "Automated workflows for national transport corridors.",
+        "tech": "ArcGIS Enterprise"
+      },
+      "kalabsha": {
+        "title": "Kalabsha Axis",
+        "description": "GIS schema design, topology enforcement, and interactive dashboards.",
+        "extra": "Route optimization using historical spatial data.",
+        "tech": "Topology Engine"
+      },
+      "qous": {
+        "title": "Qous Axis",
+        "description": "Pre/post construction land use comparison with integrated field data.",
+        "extra": "Impact assessment for surrounding urban environments.",
+        "tech": "Field Maps"
+      },
+      "dahshour": {
+        "title": "Dahshour Junction",
+        "description": "GIS modeling, dashboards, and survey workflows for transport development.",
+        "extra": "Focus on traffic analysis and network optimization.",
+        "tech": "Network Analyst"
+      },
+      "regionalRing": {
+        "title": "Regional Ring Road",
+        "description": "Spatial analysis and modular GIS databases supporting national planners.",
+        "extra": "Detailed mapping for future expansion decisions.",
+        "tech": "Spatial ETL"
+      },
+      "qenaLuxor": {
+        "title": "Qena / Luxor Road",
+        "description": "Automated land use analysis tracking infrastructure upgrades.",
+        "extra": "Satellite imagery integration for real-time monitoring.",
+        "tech": "ModelBuilder"
+      },
+      "westUpperEgypt": {
+        "title": "West Minya & Abu Simbel",
+        "description": "Large-scale environmental monitoring using RS and GIS dashboards.",
+        "extra": "Predictive models for water resource management.",
+        "tech": "Remote Sensing"
+      },
+      "medar": {
+        "title": "Medar Projects",
+        "description": "Satellite imagery analysis validating construction progress.",
+        "extra": "Automated reporting for environmental compliance.",
+        "tech": "Change Detection"
+      },
+      "disposalKsa": {
+        "title": "Disposal Sites (KSA)",
+        "description": "Spatial analysis and WMS/WFS services for remediation planning.",
+        "extra": "Tracking mitigation strategies via interactive maps.",
+        "tech": "GeoServer / PostGIS"
+      },
+      "rsKsa": {
+        "title": "National Remote Sensing (KSA)",
+        "description": "Spatial analytics for national monitoring programs.",
+        "extra": "Monitoring urban expansion and natural resources.",
+        "tech": "Advanced Analytics"
+      },
+      "tuwaik": {
+        "title": "Tuwaik Reserve",
+        "description": "Web GIS platforms with AI & IoT for smart reserve management.",
+        "extra": "Real-time wildlife tracking and sensor integration.",
+        "tech": "IoT / AI Hub"
+      },
+      "omanMarina": {
+        "title": "Oman Marina",
+        "description": "GIS-based suitability analysis and infrastructure planning.",
+        "extra": "Interactive dashboards for maritime development.",
+        "tech": "Suitability Modeler"
+      },
+      "goldenBeach": {
+        "title": "Golden Beach 3D",
+        "description": "3D GIS modeling and terrain analysis for master planning.",
+        "extra": "Visual simulations for high-end resort development.",
+        "tech": "3D Analyst"
+      },
+      "newObour": {
+        "title": "New Obour City",
+        "description": "Enterprise GIS managing utility networks across 23 sectors.",
+        "extra": "QA/QC automation for city infrastructure.",
+        "tech": "Utility Network"
+      },
+      "newSuez": {
+        "title": "New Suez City",
+        "description": "GIS schema design with real-time dashboards and automation.",
+        "extra": "Decision support for smart city planning.",
+        "tech": "Smart City Engine"
+      },
+      "mayCity": {
+        "title": "15th of May City",
+        "description": "GIS models for 37 sectors with unified utility networks.",
+        "extra": "Python-driven digital transformation workflows.",
+        "tech": "Python / ArcPy"
+      }
+    }
+  },
+
+
+  "projects": {
+    "all": "All Projects",
+    "transport": "Transport & Infrastructure",
+    "environment": "Environment & Agriculture",
+    "private": "Private Sector",
+    "nuca": "New Cities (NUCA)",
+    "strategicPortfolio": "Strategic Portfolio",
+    "delivering": "Delivering",
+    "spatialIntelligence": "Spatial Intelligence",
+    "atNationalScale": "at National Scale",
+    "pageDescription": "A proven track record of national-scale GIS and surveying projects across the MENA region.",
+    "exploreCaseStudy": "Explore Case Study",
+    "strategicOverview": "Strategic Overview",
+    "technicalHighlights": "Technical Highlights",
+    "previous": "Previous",
+    "next": "Next",
+    "items": {
+      "elDabaa": {
+        "shortTitle": "El Dabaa Corridor",
+        "title": "El Dabaa Axis Strategic Mapping",
+        "entity": "Ministry of Transport",
+        "description": "Comprehensive surveying and GIS mapping for one of Egypt's most vital transport corridors.",
+        "highlights": ["High-precision geodetic surveys", "Digital terrain modeling (DTM)", "Spatial data infrastructure integration"]
+      },
+      "kalabsha": {
+        "shortTitle": "Kalabsha Axis",
+        "title": "Kalabsha Upper Egypt Axis Project",
+        "entity": "GARBLT",
+        "description": "Surveying works for the development of the Kalabsha bridge axis on the Nile.",
+        "highlights": ["Hydrographic surveying", "Bridge alignment control", "Topographic mapping"]
+      },
+      "qous": {
+        "shortTitle": "Qous Axis",
+        "title": "Qous-Naqada Nile Corridor",
+        "entity": "GARBLT",
+        "description": "Engineering surveys for the new developmental corridor in Qena governorate.",
+        "highlights": ["Route optimization", "Land acquisition surveys", "Construction staking"]
+      },
+      "dahshour": {
+        "shortTitle": "Dahshour Road",
+        "title": "Middle Ring Road - Dahshour",
+        "entity": "Engineering Authority",
+        "description": "Critical infrastructure survey for the Middle Ring Road expansion.",
+        "highlights": ["Utility mapping", "As-built surveys", "Earthwork calculations"]
+      },
+      "regionalRing": {
+        "shortTitle": "Regional Ring Road",
+        "title": "National Regional Ring Road Project",
+        "entity": "Ministry of Transport",
+        "description": "Mapping and GIS database creation for the entire Regional Ring Road circuit.",
+        "highlights": ["Mobile mapping integration", "Asset management GIS", "Traffic flow analysis"]
+      },
+      "qenaLuxor": {
+        "shortTitle": "Qena-Luxor Axis",
+        "title": "Qena - Luxor Desert Road Development",
+        "entity": "GARBLT",
+        "description": "Surveying and design support for the desert road expansion project.",
+        "highlights": ["Aerial photogrammetry", "Geological survey support", "Road safety audits"]
+      },
+      "westUpperEgypt": {
+        "shortTitle": "West Upper Egypt",
+        "title": "West Upper Egypt Development",
+        "entity": "Ministry of Agriculture",
+        "description": "Soil analysis and topographic surveying for large-scale agricultural reclamation.",
+        "highlights": ["Soil classification mapping", "Irrigation network design", "Contour mapping"]
+      },
+      "medar": {
+        "shortTitle": "MEDAR Project",
+        "title": "Mediterranean Agriculture Remote Sensing",
+        "entity": "International Partners",
+        "description": "Using satellite imagery to monitor crop health and water consumption.",
+        "highlights": ["Remote sensing analytics", "NDVI vegetation indexing", "Yield forecasting"]
+      },
+      "disposalKsa": {
+        "shortTitle": "Waste Management KSA",
+        "title": "KSA Waste Disposal Site Selection",
+        "entity": "KSA Municipalities",
+        "description": "Spatial analysis for optimal environmental waste site locations.",
+        "highlights": ["Multi-criteria decision analysis", "Environmental impact GIS", "Hydrological risk mapping"]
+      },
+      "rsKsa": {
+        "shortTitle": "Remote Sensing KSA",
+        "title": "Satellite Monitoring - Saudi Arabia",
+        "entity": "Environmental Authority",
+        "description": "Nationwide environmental monitoring using high-resolution satellite data.",
+        "highlights": ["Change detection analysis", "Coastal erosion monitoring", "Desertification tracking"]
+      },
+      "tuwaik": {
+        "shortTitle": "Tuwaik Project",
+        "title": "Tuwaik Medical Village Survey",
+        "entity": "Private Investor",
+        "description": "Detailed site surveying and masterplan support for a private medical complex.",
+        "highlights": ["Boundary surveys", "BIM integration support", "3D laser scanning"]
+      },
+      "omanMarina": {
+        "shortTitle": "Oman Marina",
+        "title": "Marina & Resort Development - Oman",
+        "entity": "Private Developer",
+        "description": "Hydrographic and coastal surveys for a luxury marina project.",
+        "highlights": ["Bathymetric surveys", "Tidal analysis", "Coastal engineering support"]
+      },
+      "goldenBeach": {
+        "shortTitle": "Golden Beach",
+        "title": "Golden Beach Resort Infrastructure",
+        "entity": "Real Estate Group",
+        "description": "Surveying support for resort infrastructure and villa positioning.",
+        "highlights": ["Topographic surveying", "Infrastructure staking", "Landscape GIS"]
+      },
+      "newObour": {
+        "shortTitle": "New Obour City",
+        "title": "New Obour Strategic GIS",
+        "entity": "NUCA",
+        "description": "Creation of a unified GIS database for city planning and utility management.",
+        "highlights": ["Parcel management system", "Utility network GIS", "Urban planning support"]
+      },
+      "newSuez": {
+        "shortTitle": "New Suez City",
+        "title": "New Suez Urban Expansion",
+        "entity": "NUCA",
+        "description": "Comprehensive mapping of new residential and industrial sectors.",
+        "highlights": ["Base map creation", "Zoning GIS", "Road network planning"]
+      },
+      "mayCity": {
+        "shortTitle": "15th of May City",
+        "title": "15th of May City Development",
+        "entity": "NUCA",
+        "description": "Infrastructure update and digital mapping for existing urban areas.",
+        "highlights": ["Digital twin modeling", "Asset inventory", "Facility management GIS"]
+      }
+    }
+  },
+  "tech": {
+    "subheading": "Full-Stack Sovereignty",
+    "title_part1": "Technical",
+    "title_part2": "Ecosystem",
+    "description": "We bridge the gap between complex geospatial engineering and modern full-stack development. Our curated selection of technologies ensures high-concurrency, sub-second latency, and industrial-grade scalability for every deployment.",
+    "search_placeholder": "QUERY STACK COMPONENT..."
+  },
+  "tech_categories": {
+    "All": "All",
+    "Geospatial": "Geospatial",
+    "Frontend": "Frontend",
+    "Backend": "Backend",
+    "Cloud & DevOps": "Cloud & DevOps",
+    "Mobile": "Mobile"
+  },
+"tech_features": {
+  "enterprise": "Enterprise Ready",
+  "security": "Security Audited",
+  "cloud": "Cloud Native",
+  "performance": "High Performance",
+  "frontend": "Modern UI",
+  "vector": "Vector Tiling",
+  "database": "Core Database",
+  "spatial": "Spatial Analysis",
+  "opensource": "Open Source",
+  "ogc": "OGC Standards",
+  "server": "Server Mgmt",
+  "interoperable": "Interoperable",
+  "advanced": "Advanced Tech",
+  "web": "Web Centric",
+  "robust": "Robust Build",
+  "lightweight": "Lightweight",
+  "mobile": "Mobile Ready",
+  "simple": "Simple to Use",
+  "desktop": "Desktop App",
+  "analysis": "Data Analysis",
+  "plugins": "Custom Plugins",
+  "ssr": "SSR Enabled",
+  "fullstack": "Fullstack Build",
+  "typesafe": "Type Safe",
+  "scalable": "Scalable",
+  "styling": "Modern Styling",
+  "responsive": "Responsive",
+  "modern": "Modern Stack",
+  "api": "Modern API",
+  "query": "Smart Query",
+  "efficient": "Efficient",
+  "design": "UX Design",
+  "prototype": "Prototyping",
+  "collaboration": "Collaborative",
+  "realtime": "Real-time",
+  "backend": "Backend Logic",
+  "automation": "Automation",
+  "ai": "AI Integration",
+  "data": "Data Science",
+  "bigdata": "Big Data",
+  "analytics": "Analytics",
+  "distributed": "Distributed",
+  "search": "Search Engine",
+  "indexing": "Smart Indexing",
+  "fast": "Ultra Fast",
+  "caching": "Fast Caching",
+  "inmemory": "In-Memory",
+  "nosql": "NoSQL Build",
+  "flexible": "Flexible",
+  "document": "Document Based",
+  "infrastructure": "Infrastructure",
+  "global": "Global Ops",
+  "hosting": "Global Hosting",
+  "orchestration": "Orchestration",
+  "containers": "Containers",
+  "devops": "DevOps Ready",
+  "isolated": "Isolated Environment",
+  "portable": "Portable",
+  "iac": "Infrastructure as Code",
+  "multicloud": "Multi-Cloud",
+  "cicd": "CI/CD Pipeline",
+  "workflow": "Workflow Automation",
+  "crossplatform": "Cross-Platform"
+},
+  "tech_levels": {
+    "arcgis": "L7 Architecture",
+    "mapbox": "Expert",
+    "postgis": "Mastery",
+    "geoserver": "Integrator",
+    "openlayers": "Advanced",
+    "leaflet": "Expert",
+    "qgis": "Specialist",
+    "nextjs": "Senior L6",
+    "typescript": "Expert",
+    "tailwind": "Master",
+    "graphql": "Integrator",
+    "figma": "Designer",
+    "nodejs": "Architect",
+    "python": "Data Science",
+    "spark": "Big Data",
+    "elastic": "Specialist",
+    "redis": "Expert",
+    "mongodb": "L5 Admin",
+    "aws": "Cloud Architect",
+    "gcp": "Specialist",
+    "k8s": "DevOps",
+    "docker": "Expert",
+    "terraform": "Automation",
+    "github_actions": "Automation",
+    "flutter": "Mobile L5"
+  },
+  "tech_desc": {
+    "arcgis": "Corporate-level GIS infrastructure and spatial data management. Specialized in Portal, Server, and Data Store orchestration.",
+    "mapbox": "High-performance vector tile rendering with custom GL shaders and real-time data visualization.",
+    "postgis": "Advanced spatial database indexing and geometry processing. Optimized for massive spatial datasets.",
+    "geoserver": "Open-source Java server for sharing geospatial data using OGC standards (WMS, WFS, WCS).",
+    "openlayers": "Heavy-duty mapping library for complex GIS web apps. Expert in custom projections and massive vector layers.",
+    "leaflet": "Lightweight mapping engine for mobile-first spatial applications and quick interactive maps.",
+    "qgis": "Professional cartography and spatial analysis. Specialized in PyQGIS automation and plugin development.",
+    "nextjs": "Full-stack React framework for production-grade apps. Expert in SSR, ISR, and App Router architecture.",
+    "typescript": "Type-safe development for large-scale enterprise codebases to ensure stability and maintainability.",
+    "tailwind": "Utility-first CSS framework for rapid UI development and custom design systems.",
+    "graphql": "Modern API query language for efficient data fetching and complex state management.",
+    "figma": "Collaborative interface design and rapid prototyping of GIS dashboards and user workflows.",
+    "nodejs": "Scalable backend services using event-driven, non-blocking I/O for real-time GIS updates.",
+    "python": "Automated geoprocessing, ML spatial models, and advanced data science pipelines.",
+    "spark": "Unified analytics engine for big data processing and large-scale spatial analytics.",
+    "elastic": "Distributed search and analytics engine for high-volume logs and spatial metadata.",
+    "redis": "In-memory data structure store for ultra-fast caching and real-time messaging.",
+    "mongodb": "NoSQL document database for flexible data modeling and rapid prototyping.",
+    "aws": "Expertise in EC2, S3, Lambda, and VPC for high-availability spatial cloud architectures.",
+    "gcp": "Utilizing BigQuery and App Engine for scalable data analysis and global hosting.",
+    "k8s": "Container orchestration for automated deployment, scaling, and management of microservices.",
+    "docker": "Packaging applications into containers for consistent development and production environments.",
+    "terraform": "Defining and providing data center infrastructure using a high-level configuration language.",
+    "github_actions": "Automating CI/CD workflows for building, testing, and deploying from GitHub directly.",
+    "flutter": "Developing natively compiled, multi-platform GIS mobile applications from a single codebase."
+  },
+
+  "about": {
+  "title": "Architecting the Future of Geospatial Intelligence",
+  "companyName": "GeoInformatics",
+  "description": "At",
+  "descriptionIntro": "we are data-driven visionaries specializing in merging geospatial science with world-class web technologies. We develop",
+  "description2": "Since our inception, we have successfully bridged the gap between engineering complexity and digital simplicity, enabling thousands of users to perceive their data through a deeper spatial lens, with a total focus on global speed and security standards.",
+  "description3": "We are committed to delivering software solutions that exceed expectations, combining the power of spatial analysis with modern web precision to expand our clients' digital horizons.",
+  "expertTeam": "Elite Technical Experts",
+  "expertTeamDesc": "Our team unites software engineers and geomatics specialists to ensure precision-engineered code and spatial accuracy.",
+  "innovativeSolutions": "Smart Innovative Solutions",
+  "innovativeSolutionsDesc": "Leveraging AI to analyze complex geographic patterns and transform raw data into strategic insights.",
+  "dataAccuracy": "Supreme Data Precision",
+  "dataAccuracyDesc": "Rigorous data processing protocols ensuring spatial accuracy down to the millimeter for engineering projects.",
+  "globalCoverage": "Global Standards",
+  "globalCoverageDesc": "Our solutions support diverse coordinate systems and projections to fit both local and international projects.",
+  "meetOurTeam": "Meet Our Expert Team",
+  "gisSystems": "Integrated GIS Systems",
+  "spatialDatabases": "Massive Spatial Databases",
+  "smartMapping": "Smart Mapping Technologies",
+  "descriptionEnd": "with the highest standards of professionalism."
+},
+
+  "blog": {
+    "hub": "Engineering Intelligence Hub",
+    "title_main": "OUR",
+    "title_sub": "INSIGHTS.",
+    "read_suffix": "read",
+    "expert_review": "Expert Review",
+    "consult_button": "Consult Now",
+    "strategy_footer": "This strategy ensures resilient, scalable, and high-precision decision-making.",
+    "categories": {
+      "All": "All", "Data": "Data", "Surveying": "Surveying", "BIM": "BIM", "AI": "AI", "Automation": "Automation"
+    },
+        "posts": {
+      "p1": {
+        "title": "PostGIS Performance: Scaling to 100M+ Spatial Records",
+        "excerpt": "An engineering guide on handling massive spatial Big Data in a PostgreSQL environment without sacrificing speed.",
+        "content": "When building national cadastral systems, we face technical challenges related to data volumes exceeding 100 million features. Here is our strategy for achieving sub-second query performance:\n\n### 1. Spatial Partitioning\nWe utilized 'Declarative Partitioning' to split massive tables into smaller ones based on administrative codes. This allows PostgreSQL to perform 'Partition Pruning', scanning only relevant sections and reducing Disk I/O by 80%.\n\n### 2. Advanced Indexing Optimization\nWhile traditional GiST indexes rely on R-Tree structures, we implemented 'Clustered Indexes' for billions of points. We physically reordered the data on the disk to match the spatial order, significantly reducing read-head movement.\n\n### 3. Server Kernel Tuning\nWe increased `maintenance_work_mem` to accelerate index builds and adjusted `random_page_cost` to 1.1. This ensures the query planner prioritizes spatial indexes over sequential scans, allowing the system to handle complex queries from thousands of concurrent users efficiently."
+      },
+      "p2": {
+        "title": "Enterprise SDE Versioning Strategies for Corporations",
+        "excerpt": "A guide to managing multi-user editing to ensure geospatial data integrity in large-scale projects.",
+        "content": "In large organizations like utility companies, hundreds of engineers work on a single database. The challenge is preventing data conflicts.\n\n### 1. Transitioning to Branch Versioning\nIn modern ArcGIS Enterprise architectures, we adopt Branch Versioning. Unlike traditional versioning, all edits are stored in a single flat table with 'Moment-based tracking', simplifying undo operations and historical change tracking.\n\n### 2. Editor Workflow Lifecycle\nWe designed a workflow starting with a private 'Version' for each engineer, followed by an automated Reconciliation process. If a spatial conflict occurs—such as two engineers editing the same cable—the system suspends the post and alerts the administrator for manual resolution.\n\n### 3. Editing Performance\nBy using Service-based Editing, we reduced the direct load on the database, allowing field workers to edit via tablets with real-time synchronization without impacting overall system performance."
+      },
+      "p3": {
+        "title": "Spatial Data Warehousing with Google BigQuery",
+        "excerpt": "Analyzing billions of spatial points in seconds using Cloud-Native GIS architecture.",
+        "content": "Big Data analytics, such as vehicle or mobile tracking, requires processing power beyond traditional servers. This is where BigQuery GIS excels.\n\n### 1. S2 Cell Clustering Engineering\nInstead of traditional coordinates, BigQuery converts locations into S2 Cells based on Hilbert curves. This transforms complex spatial searches into simple, lightning-fast text lookups at the petabyte scale.\n\n### 2. Massive Spatial Joins\nWe tested joining 500 million points with 100,000 neighborhood polygons. Thanks to massive parallel processing, the query took only 12 seconds—a process that could take hours in traditional systems.\n\n### 3. Dashboard Integration\nWith BigQuery's support for GeoJSON and Tile APIs, it is now possible to stream results directly to web maps (like Deck.gl) without the need to simplify or generalize the data."
+      },
+      "p4": {
+        "title": "Geo-Blockchain: Securing Land Registry from Tampering",
+        "excerpt": "Integrating decentralized technology with GIS to secure property ownership and boundaries.",
+        "content": "Boundary manipulation is a major challenge in land management. We provided a solution merging surveying engineering with Blockchain.\n\n### 1. Spatial Hashing\nEvery polygon representing a property is converted into a unique digital 'Hash' based on its precise coordinates. A change of even 1mm in the boundary will completely alter the hash, instantly exposing tampering attempts.\n\n### 2. Smart Contracts\nWe designed programmatic contracts that execute ownership transfers automatically once legal conditions are met. No transfer can occur unless the geometric area in the new record matches the old record 100%.\n\n### 3. Distributed Storage\nHeavy legal documents are stored in IPFS, while only the 'Spatial Hash' is recorded on the Blockchain (Ethereum/Hyperledger). This ensures data remains permanent and unalterable by any central authority."
+      },
+      "p5": {
+        "title": "RTK vs. PPK: Drone Surveying Standards in Urban Areas",
+        "excerpt": "A practical guide to choosing the right correction technology for 1-3cm accuracy in geospatial aerial mapping.",
+        "content": "Many professional surveyors debate between RTK and PPK for drone missions. Here are the details from our field experience:\n\n### 1. The RTK Challenge (Real-Time)\nRTK relies on a continuous radio link between the drone and the base station. In urban areas, high-rise buildings cause signal multipath and datalink gaps, leading to a loss of precision in parts of the map.\n\n### 2. The Power of PPK (Post-Processing)\nIn PPK, the drone records raw GNSS data which is processed after the flight. We compared results in a dense residential zone and found that PPK maintained a 'Fix Solution' for 99% of the flight, compared to only 60% for RTK.\n\n### 3. Local Grid Transformation\nThe most critical step is using local transformation parameters (like ETM-Egypt). We integrate CORS data with drone logs to reach a horizontal RMSE of 2cm, making the outputs fully compliant with high-precision cadastral standards."
+      },
+      "p6": {
+        "title": "LiDAR Point Cloud Classification and Densification",
+        "excerpt": "Extracting millimetric Digital Elevation Models (DEM) from millions of laser points.",
+        "content": "LiDAR is the most accurate method for representing the Earth's surface, but the challenge lies in 'cleaning' the data.\n\n### 1. Ground Classification Algorithms\nWe use Cloth Simulation Filters (CSF) to separate ground points from vegetation and structures. This process involves virtually inverting the point cloud and draping a flexible 'cloth' over it; points touching the cloth are classified as ground.\n\n### 2. Multi-Return Analysis\nLaser pulses can penetrate canopy gaps. We analyze the 'Last Return' to obtain the true ground elevation under dense vegetation, something impossible with traditional Photogrammetry.\n\n### 3. Vertical Accuracy Validation\nThe point cloud is tied to Ground Control Points (GCPs) surveyed with Total Stations. The result is a noise-free DEM, ready for use in hydraulic modeling and national highway design."
+      },
+      "p7": {
+        "title": "Hydrographic Surveying: Mapping the Seabed",
+        "excerpt": "Integrating Echo Sounders with GNSS to secure navigation channels and manage dredging.",
+        "content": "Underwater surveying requires extreme synchronization between sonar sensors and vessel movement.\n\n### 1. Single vs. Multi-beam Sonar\nFor port clearing projects, we use Multi-beam Echo Sounders that sweep a wide fan across the floor. This provides 100% coverage and detects small sunken obstacles that could endanger navigation.\n\n### 2. Motion Compensation\nWaves cause vessel roll and pitch, leading to depth errors. We integrated Motion Reference Units (MRU/IMU) to correct these values in real-time, ensuring every depth point is referenced to Mean Sea Level (MSL).\n\n### 3. Dredging Volume Calculations\nBy comparing pre-and-post dredging surveys, we generate Isopach Maps showing the thickness of removed sediment. This ensures contractors are paid based on accurate engineering data."
+      },
+      "p8": {
+        "title": "Digital Documentation of Heritage (Digital Twins)",
+        "excerpt": "Using Terrestrial Laser Scanning (TLS) to preserve architectural heritage with high-fidelity 3D models.",
+        "content": "Preserving history requires accuracy beyond traditional methods. Here is our methodology for digital documentation:\n\n### 1. Terrestrial Laser Scanning (TLS)\nWe use 360-degree laser scanners to capture the finest architectural details. Phosphorescent targets are placed on-site to register dozens of scan stations into a single, consistent point cloud.\n\n### 2. Photorealistic Mesh Generation\nAfter obtaining the structural geometry, we merge high-resolution HDR photos from professional cameras with the point cloud. A textured 3D mesh is produced, reflecting original colors and stone cracks, providing an ideal reference for restoration experts.\n\n### 3. Structural Analysis\nThe digital twin allows us to measure 'lean' in minarets or walls with 1mm precision and monitor structural settlement over time by automatically comparing periodic scans."
+      },
+      "p9": {
+        "title": "Integrating BIM with GIS: A Facility Management Revolution",
+        "excerpt": "Transforming Revit engineering models into smart spatial assets for city and facility management.",
+        "content": "The gap between design (BIM) and operation (GIS) has historically been an obstacle, but we have merged them into a single workflow.\n\n### 1. COBie Data Preservation\nThe challenge isn't just moving geometry; it's moving metadata. We use FME engines to translate Revit parameters into ArcGIS geodatabase attributes, ensuring every pump's serial number and maintenance history remains spatially linked.\n\n### 2. Georeferencing BIM Models\nBIM models are often designed in local (0,0) coordinates. We project these onto real-world UTM coordinates to ensure they align perfectly with surrounding street-level utilities like water and gas lines.\n\n### 3. Operational Benefits\nWhen a leak occurs on the 5th floor, the system identifies the nearest shut-off valve—not just on that floor, but in the city's main utility network—reducing emergency response time by 70%."
+      },
+      "p10": {
+        "title": "ArcGIS Indoors: Implementation Roadmap",
+        "excerpt": "Designing positioning and navigation systems for complex buildings, airports, and hospitals.",
+        "content": "Navigation doesn't stop at the front door. Here is how to build an integrated indoor navigation system:\n\n### 1. IMDF and IPS Standards\nWe adopt Apple's Indoor Mapping Data Format (IMDF) to ensure compatibility with smartphones. We utilize BLE Beacons or WiFi Fingerprinting to provide the 'Blue Dot' for users inside airport terminals or hospitals.\n\n### 2. Indoor Routing Networks\nA geometric network is built including elevators, escalators, and wheelchair ramps. The system guides the user via the shortest safe path, respecting the security constraints of each floor.\n\n### 3. Asset Management Integration\nInstead of searching for a fire extinguisher or medical device in a massive building, the dashboard allows staff to see asset locations in real-time on the map, significantly improving operational efficiency."
+      },
+      "p11": {
+        "title": "Smart Cities 3D Web Scenes: High-Performance Standards",
+        "excerpt": "Streaming and analyzing massive 3D city data via web browsers using I3S standards.",
+        "content": "Displaying a whole city in 3D requires smart resource management.\n\n### 1. I3S and 3D Tiles Standards\nWe use Indexed 3D Scene Layers (I3S) to partition massive models into variable Levels of Detail (LOD). This ensures the browser only loads what the eye sees, guaranteeing smooth performance even on average devices.\n\n### 2. Interactive Spatial Analytics\nOur dashboards allow planners to conduct Shadow Impact and Viewshed analysis directly in the browser, evaluating the impact of new towers on surrounding areas.\n\n### 3. Hybrid Data Integration\nWe merge satellite-derived meshes with architectural CAD models and LiDAR points in a single scene, providing a comprehensive view for urban planners."
+      },
+      "p12": {
+        "title": "Connecting IoT to Spatial Digital Twins",
+        "excerpt": "Transforming static maps into live systems that respond to real-time sensor data.",
+        "content": "A Digital Twin is incomplete without live data.\n\n### 1. MQTT and WebSockets Protocols\nWe created a connection engine that receives sensor data (temperature, humidity, vibration) and updates feature attributes on the map instantly without a page refresh.\n\n### 2. Geofencing Alerts\nWhen a sensor exceeds a threshold, the system automatically changes the feature's color on the map to red and sends an alert to the nearest maintenance team based on their GPS-detected location.\n\n### 3. Predictive Maintenance\nBy analyzing IoT time-series data within the GIS, we can predict the failure probability of electrical transformers or water pumps weeks before they actually fail."
+      },
+      "p13": {
+        "title": "GeoAI: Automated Feature Extraction via Mask R-CNN",
+        "excerpt": "Using Deep Learning to automate urban monitoring and map production from aerial imagery.",
+        "content": "Artificial Intelligence is the only way to keep pace with rapid urban expansion.\n\n### 1. Neural Network Training\nWe used Mask R-CNN architecture to train our models on 30cm high-resolution satellite imagery. The model doesn't just locate buildings; it performs 'Instance Segmentation' to draw their boundaries precisely.\n\n### 2. Regularization Post-Processing\nSince AI outputs can be jagged, we developed algorithms for 'Orthogonalization', straightening corners to meet official engineering and cadastral standards.\n\n### 3. National Monitoring Applications\nThis system is used to monitor agricultural encroachments and inventory national real estate assets, reducing manual digitizing time by 95%."
+      },
+      "p14": {
+        "title": "LULC Classification with TensorFlow and Sentinel-2",
+        "excerpt": "Monitoring environmental and urban changes using multi-spectral satellite imagery.",
+        "content": "Understanding Land Use Land Cover (LULC) changes is the key to sustainable development.\n\n### 1. Spectral Signature Analysis\nWe use Sentinel-2 imagery which provides non-visible bands like Near-Infrared. This allows us to distinguish crop types and vegetation health with high accuracy.\n\n### 2. Recurrent Neural Networks (RNN/LSTM)\nSince land cover changes with seasons, we use LSTM models to analyze image time-series, helping distinguish between fallow land and buildings under construction.\n\n### 3. Urban Heat Maps\nWe also extract Land Surface Temperature (LST) to link urban sprawl with heat islands, helping planners design cooler cities by strategically distributing green spaces."
+      },
+      "p15": {
+        "title": "Automated 3D Object Detection in LiDAR Point Clouds",
+        "excerpt": "Utilizing PointNet++ architecture to classify infrastructure assets in massive datasets.",
+        "content": "Classifying point clouds manually is a monumental task, so we replaced it with AI.\n\n### 1. Point-based Deep Learning\nUnlike traditional images, PointNet++ works directly on (X, Y, Z) coordinates. This allows the model to understand the complex geometric shapes of assets like power poles and traffic signs.\n\n### 2. Automated Asset Inventory\nOnce classified, the system extracts the center coordinates of each feature and exports it as a GIS point layer, automatically calculating height and volume.\n\n### 3. Power Grid Management\nWe use this to identify clearance distances between high-voltage cables and surrounding trees, alerting maintenance teams to potential hazards or fire risks."
+      },
+      "p16": {
+        "title": "Predictive Traffic Analytics with ST-GCN",
+        "excerpt": "Predicting traffic congestion before it happens using spatial-temporal deep learning.",
+        "content": "Traffic isn't random; it follows predictable patterns.\n\n### 1. Graph Modeling\nWe represent streets as Nodes and Edges. Using Spatial-Temporal Graph Convolutional Networks (ST-GCN), we capture relationships between adjacent streets and how congestion in one impacts the others.\n\n### 2. Travel Time Forecasting\nThe system predicts traffic states for the next 60 minutes with 92% accuracy, allowing control rooms to reroute public transit or adjust smart signal timing proactively.\n\n### 3. Accident Analysis\nBy merging historical accident data with real-time traffic, the system identifies 'Black Spots' where the probability of an accident increases under specific conditions (like rain or peak hours)."
+      },
+      "p17": {
+        "title": "QA/QC Automation with ArcPy",
+        "excerpt": "Turning tedious manual map checks into high-speed programmatic validation scripts.",
+        "content": "Data quality is what separates a useful map from a misleading one.\n\n### 1. Topology Validation Engine\nWe built a Python library using ArcPy that checks over 50 geometric rules (e.g., no gaps, no overlaps, network connectivity). The script processes millions of features in minutes and generates detailed error reports.\n\n### 2. Automated Data Cleaning\nFor simple errors like duplicate vertices or sliver polygons, the script fixes them automatically based on predefined rules, saving thousands of manual labor hours.\n\n### 3. Workflow Integration\nThe system acts as a Gateway; no data is accepted into the central SDE database unless it passes the 100% programmatic quality check."
+      },
+      "p18": {
+        "title": "FME Pipelines for Complex Spatial Transformation",
+        "excerpt": "Solving data interoperability challenges between different engineering systems (CAD to GIS).",
+        "content": "The biggest challenge in GIS projects is inconsistent data formats.\n\n### 1. Spatial ETL Engine\nWe use Safe Software FME to build intelligent transformation pipelines. The system reads complex CAD files, resolves overlaps, and rebuilds topology to fit GIS database rules.\n\n### 2. Schema Mapping\nMetadata mapping is automated, where CAD layers are converted to GIS attributes, ensuring no engineering information is lost during the transition.\n\n### 3. Unified Spatial References\nThe system corrects spatial shifts and unifies projections (datums) to ensure that all data from various sources aligns perfectly with sub-millimeter precision."
+      },
+      "p19": {
+        "title": "Automating ArcGIS Enterprise Management via Python",
+        "excerpt": "Managing servers, users, and services using DevOps scripts for system stability.",
+        "content": "Managing a massive GIS system serving thousands of users requires powerful automation tools.\n\n### 1. Automated Archiving and Publishing\nWe used the ArcGIS API for Python to automate service publishing and deployment between Development, Staging, and Production (CI/CD) environments at the click of a button.\n\n### 2. Server Performance Monitoring\nCustom scripts monitor RAM and CPU usage for every server in the site, automatically restarting failed services and emailing technical reports to the team.\n\n### 3. Enterprise Identity Management\nAutomating user onboarding and group distribution based on HR records, ensuring every employee has secure access only to the data they need."
+      },
+      "p20": {
+        "title": "Automated Atlas and Cartographic Production",
+        "excerpt": "Generating thousands of customized detail maps using ArcPy.mp techniques.",
+        "content": "When a client requests a map for every village in the country, manual work becomes impossible.\n\n### 1. Dynamic Map Templates\nWe designed smart templates where elements (legends, north arrows, coordinates) update automatically based on the exported geographic extent.\n\n### 2. Smart Labeling Processing\nStreet and landmark labels are distributed automatically using the Maplex engine, with additional scripts to prevent text overlap in dense areas, ensuring printed clarity.\n\n### 3. Batch Exporting\nThe system generates over 10,000 high-quality PDFs in a single night with full indexing and interactive links, supporting national census and planning projects with unparalleled efficiency."
+      }
+    }
+  },
+
+  "common": {
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us",
+    "send": "Send",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "image": "Image"
+  },
+
+  "faq": {
+    "categories": {
+      "all": "All",
+      "services": "Services",
+      "technology": "Technology",
+      "data": "Data",
+      "remoteSensing": "Remote Sensing",
+      "cloud": "Cloud",
+      "support": "Support",
+      "implementation": "Implementation"
+    },
+    "ui": {
+      "badge": "SPATIAL KNOWLEDGE HUB",
+      "title": "EXPERT",
+      "titleHighlight": "ANSWERS",
+      "searchPlaceholder": "Search technical documentation...",
+      "learnMore": "LEARN MORE",
+      "techDocs": "TECHNICAL DOCUMENTATION",
+      "noResults": "No matching architectural insights found"
+    },
+    "form": {
+      "title1": "Didn't find your",
+      "title2": "Specific Answer?",
+      "desc": "Our solution architects are ready to assist with your specific enterprise spatial challenges.",
+      "status": "Architects Online",
+      "inputName": "Full Name / Company",
+      "inputEmail": "Professional Email",
+      "inputMsg": "Describe your technical challenge...",
+      "btn": "Submit Inquiry"
+    },
+    "cta": {
+      "title": "Ready to Build the",
+      "highlight": "Future of Location?",
+      "desc": "Join elite organizations leveraging our Enterprise GIS frameworks.",
+      "btnPrimary": "Start Your Roadmap",
+      "btnSecondary": "Service Catalog"
+    },
+    "questions": [
+      {
+        "id": 1,
+        "category": "Services",
+        "question": "What specific Enterprise GIS architectures do you support?",
+        "answer": "We specialize in multi-tier Enterprise GIS architectures. This includes High Availability (HA) setups for ArcGIS Enterprise (Portal, Server, Data Store) and distributed Open Source stacks using PostGIS/GeoServer clusters."
+      },
+      {
+        "id": 2,
+        "category": "Services",
+        "question": "Do you provide custom Web-GIS dashboard development?",
+        "answer": "Yes, we develop high-performance spatial dashboards using React, Leaflet, and Mapbox. We integrate complex data visualization libraries like D3.js with real-time map layers."
+      },
+      {
+        "id": 3,
+        "category": "Services",
+        "question": "Can you assist in Smart City planning and spatial analysis?",
+        "answer": "Absolutely. We provide urban heat map analysis, traffic flow simulation, and zoning optimization based on high-precision population density data."
+      },
+      {
+        "id": 4,
+        "category": "Technology",
+        "question": "How do you handle Big Spatial Data and Real-time Feeds?",
+        "answer": "We leverage Spatial Data Lakes and NoSQL databases like MongoDB/Elasticsearch. Using ArcGIS Velocity, we process millions of GPS pings per second."
+      },
+      {
+        "id": 5,
+        "category": "Technology",
+        "question": "What is your methodology for GIS-BIM integration?",
+        "answer": "We bridge the gap using a 4-step process: Reality capture via LiDAR, semantic mapping of BIM objects, API-driven synchronization, and visualization in engines like Unreal Engine 5."
+      },
+      {
+        "id": 6,
+        "category": "Technology",
+        "question": "How do you apply Generative AI in Geospatial workflows?",
+        "answer": "We use LLMs to automate SQL spatial queries and GANs for enhancing satellite imagery and predicting urban expansion patterns based on historical data."
+      },
+      {
+        "id": 7,
+        "category": "Data",
+        "question": "How do you ensure OGC compliance and Data Governance?",
+        "answer": "We strictly follow OGC standards (WMS, WFS). Our framework includes automated Topology Rules, metadata management via ISO 19115, and versioned editing."
+      },
+      {
+        "id": 8,
+        "category": "Data",
+        "question": "What is your process for Legacy Data Migration?",
+        "answer": "We use advanced ETL tools like FME and custom Python scripts to clean and migrate legacy CAD or Shapefile data into structured Enterprise Geodatabases."
+      },
+      {
+        "id": 9,
+        "category": "Data",
+        "question": "Do you offer Data Cleaning and Topology Correction?",
+        "answer": "Yes. We run automated scripts to detect overlapping polygons and silver polygons. Our team manually verifies critical errors to guarantee 99.9% accuracy."
+      },
+      {
+        "id": 10,
+        "category": "Remote Sensing",
+        "question": "Which Deep Learning models do you use for Imagery Analysis?",
+        "answer": "We deploy U-Net and Mask R-CNN architectures for feature extraction. Our models excel in Change Detection and Land Use/Land Cover (LULC) classification."
+      },
+      {
+        "id": 11,
+        "category": "Remote Sensing",
+        "question": "Can you process Hyperspectral and LiDAR data?",
+        "answer": "Yes. We process LiDAR point clouds for high-resolution DEM/DTM models. Hyperspectral analysis is used for precision agriculture and environmental monitoring."
+      },
+      {
+        "id": 12,
+        "category": "Remote Sensing",
+        "question": "Do you provide Time-Series Satellite Analysis?",
+        "answer": "We offer multi-temporal analysis to track changes over decades. Vital for monitoring coastal erosion or mega-project construction progress."
+      },
+      {
+        "id": 13,
+        "category": "Cloud",
+        "question": "Do you support Cloud-Native GIS Migration (AWS/Azure)?",
+        "answer": "Yes, we handle migrations to AWS (PostGIS) and Azure (Azure Maps). We implement containerized GIS using Docker and Kubernetes for automatic scaling."
+      },
+      {
+        "id": 14,
+        "category": "Cloud",
+        "question": "How is security handled in Cloud GIS environments?",
+        "answer": "We implement multi-layered security: Encryption at rest (TLS 1.3), Row-Level Security (RLS), and Attribute-Based Access Control (ABAC)."
+      },
+      {
+        "id": 15,
+        "category": "Support",
+        "question": "What are your SLA response times for Critical Systems?",
+        "answer": "Our Premium SLA guarantees a 1-hour response for P1 (System Down) incidents. We provide 24/7 proactive monitoring to ensure 99.9% uptime."
+      },
+      {
+        "id": 16,
+        "category": "Support",
+        "question": "Do you provide on-site technical support?",
+        "answer": "Yes, we can deploy resident engineers for large-scale projects to provide immediate troubleshooting and workflow optimization directly at your office."
+      },
+      {
+        "id": 17,
+        "category": "Implementation",
+        "question": "What is the typical timeline for an Enterprise GIS rollout?",
+        "answer": "A standard rollout takes 6-12 months: 2 months for Requirement Analysis, 4 months for Infrastructure & Development, and 2 months for UAT."
+      },
+      {
+        "id": 18,
+        "category": "Implementation",
+        "question": "Do you provide custom mobile GIS apps for field collection?",
+        "answer": "Yes, we build custom field applications using ArcGIS Field Maps or custom Flutter apps that work offline and sync data once a connection is established."
+      }
+    ]
+  },
+
+  "team": {
+    "ui": {
+      "badge": "Geospatial Experts",
+      "title": "Our Leadership",
+      "titleHighlight": "Team",
+      "description": "We combine deep academic expertise with technical innovation to deliver game-changing geospatial solutions.",
+      "achievementsLabel": "Key Achievements"
+    },
+    "stats": [
+      { "label": "Certified Experts", "value": "50+" },
+      { "label": "Years Experience", "value": "15+" },
+      { "label": "Global Certs", "value": "100+" },
+      { "label": "Projects", "value": "200+" }
+    ],
+
+  "members": [
+  {
+    "id": 1,
+    "name": "Dr. Mohamed Badawy",
+    "role": "Chief Executive Officer",
+    "expertise": "BIM-GIS Integration & Digital Twins",
+    "bio": "A visionary leader in integrating BIM with GIS. Dr. Badawy has pioneered digital transformation strategies for smart cities and overseen the development of complex digital twins for major national infrastructure projects across the MENA region.",
+    "education": "Ph.D. in Engineering & Geospatial Systems",
+    "location": "Cairo, Egypt",
+    "image": "/assets/images/1691794846858.jpg",
+    "email": "m.badawy@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["BIM Manager Certified", "Digital Twin Strategist", "20+ Years Experience"]
+  },
+  {
+    "id": 2,
+    "name": "Eng. Badr Barfan",
+    "role": "Head of AI & Remote Sensing",
+    "expertise": "Deep Learning & Satellite Imagery",
+    "bio": "A specialist in applying Artificial Intelligence to Earth Observation. He develops proprietary Deep Learning architectures for automated feature extraction from high-resolution satellite imagery (VHR).",
+    "education": "M.Sc. in AI & Remote Sensing",
+    "location": "Cairo, Egypt",
+    "image": "/assets/images/1609580749773.jpg",
+    "email": "b.barfan@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["TensorFlow Expert", "GeoAI Innovator", "Satellite Data Specialist"]
+  },
+  {
+    "id": 3,
+    "name": "Saad Barghouth",
+    "role": "Senior Spatial Data Architect",
+    "expertise": "Enterprise Geodatabases & Big Data",
+    "bio": "Expert in designing massive spatial data schemas and high-availability Enterprise Geodatabases. He specializes in SQL performance tuning for petabyte-scale datasets.",
+    "education": "B.Sc. in Computer Science & Geomatics",
+    "location": "Cairo, Egypt",
+    "image": "/assets/images/IMG-20251112-WA0021.jpg",
+    "email": "s.barghouth@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["PostgreSQL Master", "Data Security Lead", "Cloud Infrastructure"]
+  },
+  {
+    "id": 4,
+    "name": "Eng. Amr Elsager",
+    "role": "Lead GIS Developer",
+    "expertise": "Full-Stack Web GIS & Automation",
+    "bio": "A full-stack engineer focused on building high-performance Web GIS platforms and building custom ArcGIS Pro add-ins using Python.",
+    "education": "B.Sc. in Software Engineering & GIS",
+    "location": "Giza, Egypt",
+    "image": "/assets/images/1649235665601.jpg",
+    "email": "a.elsager@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["ArcGIS API Master", "Python Automation Lead", "Geospatial UI/UX"]
+  },
+  {
+    "id": 5,
+    "name": "Eng. Nassar",
+    "role": "Principal Solution Architect",
+    "expertise": "GIS Infrastructure & Security",
+    "bio": "Specialized in engineering robust GIS site infrastructures. He designs highly secure, multi-tier system architectures that ensure 99.9% uptime for mission-critical portals.",
+    "education": "B.Sc. in Information Technology",
+    "location": "Cairo, Egypt",
+    "image": "/assets/images/1764073606954.png",
+    "email": "nassar@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["System Architecture", "Security Expert", "Enterprise Integration"]
+  },
+  {
+    "id": 6,
+    "name": "Eng. Kirolos",
+    "role": "Senior DevOps Engineer",
+    "expertise": "Spatial Cloud Ops & Virtualization",
+    "bio": "Kirolos bridges the gap between development and operations. He specializes in containerizing geospatial workloads using Docker and Kubernetes.",
+    "education": "B.Sc. in Computer Engineering",
+    "location": "Cairo, Egypt",
+    "image": "/assets/images/1734470791454.jpg",
+    "email": "kirolos@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["Kubernetes Specialist", "CI/CD Pipeline Lead", "Cloud-Native Expert"]
+  },
+  {
+    "id": 7,
+    "name": "Eng. Sherif",
+    "role": "Quality Assurance & QA/QC Lead",
+    "expertise": "Spatial Data Accuracy & Compliance",
+    "bio": "Dedicated to geospatial data excellence. Sherif designs automated QA/QC workflows to ensure products meet OGC standards and ISO 19115 requirements.",
+    "education": "B.Sc. in Geomatics",
+    "location": "Cairo, Egypt",
+    "image": "/assets/images/1763940244673.jpg",
+    "email": "sherif@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["ISO Standards Expert", "Topology Specialist", "QC Automation"]
+  },
+  {
+    "id": 8,
+    "name": "Eng. Salah",
+    "role": "Drone Mapping & Surveying Lead",
+    "expertise": "UAV Photogrammetry & Geodesy",
+    "bio": "Leader of UAV aerial survey operations. Salah specializes in producing high-accuracy cadastral maps and 3D terrain models using LiDAR sensors.",
+    "education": "B.Sc. in Surveying Engineering",
+    "location": "Giza, Egypt",
+    "image": "/assets/images/1754711654272.jpg",
+    "email": "salah@geoinformatics.com",
+    "linkedin": "#",
+    "achievements": ["Licensed Drone Pilot", "LiDAR Expert", "Precision Surveying"]
+  }
+]
+  },
+
+  
+  "servicesShowcase": {
+    "ourCoreExpertise": "Our Core",
+    "coreExpertiseHighlight": "Expertise",
+    "description": "We deliver integrated geospatial solutions powered by world-class technology to support decision-making and digital transformation.",
+    "exploreDetailedAnalysis": "Explore Detailed Analysis",
+    "items": {
+      "enterprise-gis": {
+        "title": "Enterprise GIS Solutions",
+        "description": "We build integrated geospatial infrastructures for organizations, enabling massive spatial data management and connecting departments.",
+        "features": ["ArcGIS Enterprise", "System Architecture", "Cloud Deployment"]
+      },
+      "remote-sensing": {
+        "title": "Remote Sensing & AI",
+        "description": "Leverage advanced remote sensing and AI to analyze satellite imagery, monitor environmental changes, and perform automated feature extraction.",
+        "features": ["Satellite Imagery Analysis", "AI Feature Extraction", "Change Detection"]
+      },
+      "drone-mapping": {
+        "title": "Precision Drone Mapping",
+        "description": "Centimeter-level accuracy aerial surveying services. Ideal for engineering projects, volumetric calculations, and 3D models.",
+        "features": ["Topographic Surveys", "3D Photogrammetry", "RTK Accuracy"]
+      },
+      "digital-twins": {
+        "title": "3D Digital Twins",
+        "description": "Creating smart digital twins for cities and facilities by integrating GIS data with BIM models for interactive simulation.",
+        "features": ["Smart City Models", "BIM Integration", "Real-time Simulation"]
+      },
+      "data-engineering": {
+        "title": "Spatial Data Engineering",
+        "description": "Design and management of large-scale geospatial databases. We ensure data quality through advanced ETL pipelines.",
+        "features": ["Database Optimization", "Data Cleaning", "Automated Workflows"]
+      },
+      "business-intelligence": {
+        "title": "Location Intelligence",
+        "description": "Transforming spatial data into strategic insights with custom interactive dashboards linking performance to geography.",
+        "features": ["Custom Dashboards", "Spatial Analytics", "Risk Management"]
+      }
+    }
+  },
+
+  
+  "insights": {
+    "ui": {
+      "badge": "The Spatial Revolution",
+      "titleMain": "GIS &",
+      "titleHighlight": "Remote Sensing",
+      "description": "Moving beyond simple maps into a world of multidimensional spatial intelligence, where every pixel tells a story of efficiency, safety, and growth.",
+      "deepInsight": "Deep Insight",
+      "methodology": "Core Methodology",
+      "engineProtocol": "Spatial Engine Protocol",
+      "demoBtn": "Request Technical Demo",
+      "caseStudiesBtn": "Case Studies"
+    },
+    "items": {
+      "urban": {
+        "title": "Smart Urban Governance",
+        "tagline": "Building the Cities of Tomorrow",
+        "shortDesc": "Architecting resilient urban ecosystems using digital twins and spatial AI.",
+        "longDesc": "Urbanization requires precision. We utilize GIS to create 'Digital Twins' of cities, allowing for real-time monitoring of utility grids, traffic congestion patterns, and land-use efficiency. By integrating IoT sensors with spatial data, we help municipalities reduce energy waste and predict infrastructure fatigue before it happens.",
+        "stats": ["30% Traffic Reduction", "25% Power Saving", "Digital Twins"],
+        "features": ["BIM-GIS Integration", "3D Solar Potential Mapping", "Underground Utility Detection"]
+      },
+      "environment": {
+        "title": "Environmental Intelligence",
+        "tagline": "Planetary Health Monitoring",
+        "shortDesc": "Leveraging multi-spectral satellite imagery to combat climate volatility.",
+        "longDesc": "Our environmental models process terabytes of Sentinel and Landsat data to track deforestation, carbon sequestration, and wetland health. We provide decision-makers with advanced 'Change Detection' algorithms that highlight ecological shifts over decades, enabling proactive conservation rather than reactive patches.",
+        "stats": ["Real-time Deforestation Alerts", "Carbon Credit Auditing", "Remote Sensing"],
+        "features": ["LULC Classification", "Coastal Erosion Analytics", "Hydrological Modeling"]
+      },
+      "logistics": {
+        "title": "Autonomous Logistics",
+        "tagline": "Dynamic Supply Chain Flow",
+        "shortDesc": "Optimizing the global movement of goods through location intelligence.",
+        "longDesc": "Logistics is a spatial puzzle. By applying Network Analysis and heuristic routing algorithms, we solve complex 'Vehicle Routing Problems' (VRP). Our systems don't just find the shortest path; they find the most fuel-efficient, weather-resilient, and time-accurate routes for global fleets.",
+        "stats": ["15% Fuel Reduction", "99% Delivery Accuracy", "Network Analyst"],
+        "features": ["Cold-Chain Geofencing", "Dynamic Rerouting", "Warehouse Proximity Analysis"]
+      },
+      "agriculture": {
+        "title": "Precision Bio-Systems",
+        "tagline": "Data-Driven Food Security",
+        "shortDesc": "Maximizing agricultural ROI through multispectral crop analysis.",
+        "longDesc": "We bring GIS to the field. Using NDVI (Normalized Difference Vegetation Index) and thermal imagery, we identify crop stress before it's visible to the human eye. This allows for 'Variable Rate Application' (VRA) of water and fertilizers, drastically reducing chemical runoff and increasing harvest yields per hectare.",
+        "stats": ["40% Less Fertilizer", "20% Yield Increase", "Precision Ag"],
+        "features": ["Soil Salinity Mapping", "Pest Outbreak Prediction", "Automated Irrigation GIS"]
+      },
+      "emergency": {
+        "title": "Mission Critical Response",
+        "tagline": "Spatial Crisis Coordination",
+        "shortDesc": "Saving lives through rapid hazard mapping and situational awareness.",
+        "longDesc": "When disaster strikes, spatial data is the most valuable currency. Our platforms provide a 'Common Operational Picture' (COP) that syncs ground teams with satellite updates. From modeling flood inundation zones to calculating the fastest evacuation routes in burning forests, we provide the tech that protects lives.",
+        "stats": ["Fastest Response Time", "Risk Zone Prediction", "Hazus-MH"],
+        "features": ["Evacuation Modeling", "Live Fire Tracking", "Damage Proxy Maps"]
+      },
+      "strategy": {
+        "title": "Location Analytics",
+        "tagline": "Spatial Business Intelligence",
+        "shortDesc": "Unlocking market potential through demographic spatial modeling.",
+        "longDesc": "We transform 'Where' into 'Why'. By overlaying psychographic data with drive-time polygons and competitor heatmaps, we help retail giants and developers identify high-yield locations. Our spatial regression models predict revenue based on foot traffic, accessibility, and neighborhood growth trends.",
+        "stats": ["High-Confidence ROI", "Market Gap Analysis", "Business Analyst"],
+        "features": ["Cannibalization Analysis", "Huff Model Processing", "Site Selection AI"]
+      }
+    }
+  },
+
+  
+  "whyChooseUs": {
+    "subtitle": "Strategic Excellence",
+    "title": "Architecting Your",
+    "partner": "Spatial Vision",
+    "withUs": "with Precision",
+    "footer": "End of Strategic Overview • Moving to Solutions",
+    "items": {
+      "0": {
+        "title": "Domain Authority",
+        "highlight": "Industry Leadership",
+        "desc": "We don't just use GIS tools; we architect them. Our team holds specialized certifications and decades of experience in solving complex spatial challenges for global enterprises.",
+        "tags": ["Certified Experts", "Proven Track Record", "Technical Leadership"]
+      },
+      "1": {
+        "title": "Mission-Critical Security",
+        "highlight": "Sovereign Data Protection",
+        "desc": "Your spatial data is a strategic asset. We implement military-grade encryption and strict governance protocols to ensure your information remains secure and compliant.",
+        "tags": ["ISO Compliant", "End-to-End Encryption", "Data Sovereignty"]
+      },
+      "2": {
+        "title": "Next-Gen GeoAI",
+        "highlight": "Automated Intelligence",
+        "desc": "Move beyond manual mapping. We integrate Machine Learning and Computer Vision to automate feature extraction, saving thousands of manual labor hours.",
+        "tags": ["Deep Learning", "Automated Workflows", "Feature Extraction"]
+      },
+      "3": {
+        "title": "Scalable Infrastructure",
+        "highlight": "Cloud-Native Excellence",
+        "desc": "Whether it's on-premise or cloud-native (AWS/Azure), our solutions are built to scale effortlessly as your data grows from gigabytes to petabytes.",
+        "tags": ["Auto-Scaling", "Cloud Migration", "High Availability"]
+      },
+      "4": {
+        "title": "Real-Time Analytics",
+        "highlight": "Predictive Insights",
+        "desc": "Transform static maps into living dashboards. We provide real-time spatial analytics that allow you to predict trends and respond to emergencies instantly.",
+        "tags": ["Live Dashboards", "Predictive Modeling", "IoT Integration"]
+      },
+      "5": {
+        "title": "Rapid Deployment",
+        "highlight": "Agile Implementation",
+        "desc": "Time is money. Our modular development approach ensures that you get your core GIS functionality up and running in weeks, not months.",
+        "tags": ["Agile Sprints", "Modular Design", "Fast ROI"]
+      },
+      "6": {
+        "title": "Capacity Building",
+        "highlight": "Knowledge Transfer",
+        "desc": "We don't just deliver a product; we empower your people. Our comprehensive training programs ensure your team can manage the system independently.",
+        "tags": ["Staff Training", "Technical Support", "Workshops"]
+      },
+      "7": {
+        "title": "Tailored Partnership",
+        "highlight": "Client-Centric Success",
+        "desc": "Every project is unique. We offer flexible engagement models and dedicated support engineers who understand your specific industry requirements.",
+        "tags": ["Custom Solutions", "24/7 Support", "Strategic Partner"]
+      }
+    }
+  },
+  
+  
+  "insights": {
+    "ui": {
+      "badge": "The Spatial Revolution",
+      "titleMain": "GIS &",
+      "titleHighlight": "Remote Sensing",
+      "description": "Moving beyond simple maps into a world of multidimensional spatial intelligence, where every pixel tells a story of efficiency, safety, and growth.",
+      "deepInsight": "Deep Insight",
+      "methodology": "Core Methodology",
+      "engineProtocol": "Spatial Engine Protocol",
+      "demoBtn": "Request Technical Demo",
+      "caseStudiesBtn": "Case Studies"
+    },
+    "items": {
+      "urban": {
+        "title": "Smart Urban Governance",
+        "tagline": "Building the Cities of Tomorrow",
+        "shortDesc": "Architecting resilient urban ecosystems using digital twins and spatial AI.",
+        "longDesc": "Urbanization requires precision. We utilize GIS to create 'Digital Twins' of cities, allowing for real-time monitoring of utility grids, traffic congestion patterns, and land-use efficiency. By integrating IoT sensors with spatial data, we help municipalities reduce energy waste and predict infrastructure fatigue before it happens.",
+        "stats": ["30% Traffic Reduction", "25% Power Saving", "Digital Twins"],
+        "features": ["BIM-GIS Integration", "3D Solar Potential Mapping", "Underground Utility Detection"]
+      },
+      "environment": {
+        "title": "Environmental Intelligence",
+        "tagline": "Planetary Health Monitoring",
+        "shortDesc": "Leveraging multi-spectral satellite imagery to combat climate volatility.",
+        "longDesc": "Our environmental models process terabytes of Sentinel and Landsat data to track deforestation, carbon sequestration, and wetland health. We provide decision-makers with advanced 'Change Detection' algorithms that highlight ecological shifts over decades, enabling proactive conservation rather than reactive patches.",
+        "stats": ["Real-time Deforestation Alerts", "Carbon Credit Auditing", "Remote Sensing"],
+        "features": ["LULC Classification", "Coastal Erosion Analytics", "Hydrological Modeling"]
+      },
+      "logistics": {
+        "title": "Autonomous Logistics",
+        "tagline": "Dynamic Supply Chain Flow",
+        "shortDesc": "Optimizing the global movement of goods through location intelligence.",
+        "longDesc": "Logistics is a spatial puzzle. By applying Network Analysis and heuristic routing algorithms, we solve complex 'Vehicle Routing Problems' (VRP). Our systems don't just find the shortest path; they find the most fuel-efficient, weather-resilient, and time-accurate routes for global fleets.",
+        "stats": ["15% Fuel Reduction", "99% Delivery Accuracy", "Network Analyst"],
+        "features": ["Cold-Chain Geofencing", "Dynamic Rerouting", "Warehouse Proximity Analysis"]
+      },
+      "agriculture": {
+        "title": "Precision Bio-Systems",
+        "tagline": "Data-Driven Food Security",
+        "shortDesc": "Maximizing agricultural ROI through multispectral crop analysis.",
+        "longDesc": "We bring GIS to the field. Using NDVI (Normalized Difference Vegetation Index) and thermal imagery, we identify crop stress before it's visible to the human eye. This allows for 'Variable Rate Application' (VRA) of water and fertilizers, drastically reducing chemical runoff and increasing harvest yields per hectare.",
+        "stats": ["40% Less Fertilizer", "20% Yield Increase", "Precision Ag"],
+        "features": ["Soil Salinity Mapping", "Pest Outbreak Prediction", "Automated Irrigation GIS"]
+      },
+      "emergency": {
+        "title": "Mission Critical Response",
+        "tagline": "Spatial Crisis Coordination",
+        "shortDesc": "Saving lives through rapid hazard mapping and situational awareness.",
+        "longDesc": "When disaster strikes, spatial data is the most valuable currency. Our platforms provide a 'Common Operational Picture' (COP) that syncs ground teams with satellite updates. From modeling flood inundation zones to calculating the fastest evacuation routes, we provide the tech that protects lives.",
+        "stats": ["Fastest Response Time", "Risk Zone Prediction", "Hazus-MH"],
+        "features": ["Evacuation Modeling", "Live Fire Tracking", "Damage Proxy Maps"]
+      },
+      "strategy": {
+        "title": "Location Analytics",
+        "tagline": "Spatial Business Intelligence",
+        "shortDesc": "Unlocking market potential through demographic spatial modeling.",
+        "longDesc": "We transform 'Where' into 'Why'. By overlaying psychographic data with drive-time polygons and competitor heatmaps, we help retail giants identify high-yield locations. Our spatial regression models predict revenue based on foot traffic, accessibility, and neighborhood growth trends.",
+        "stats": ["High-Confidence ROI", "Market Gap Analysis", "Business Analyst"],
+        "features": ["Cannibalization Analysis", "Huff Model Processing", "Site Selection AI"]
+      }
+    }
+  },
+  
+  "testimonials": {
+    "badge": "Client Success Stories",
+    "title": "Trusted by <span class='text-blue-600'>Industry Leaders</span>",
+    "description": "See how our geospatial solutions are transforming operations for government entities and private organizations across the Middle East.",
+    "items": {
+      "0": {
+        "name": "Dr. Ahmed Hassan",
+        "position": "GIS Director",
+        "company": "Ministry of Transport",
+        "text": "GeoInformatics transformed our land use planning workflows. Their enterprise GIS solutions reduced our processing time by 60% and enabled real-time decision-making across multiple transport corridors.",
+        "project": "El-Dabaa & Kalabsha Axis Projects"
+      },
+      "1": {
+        "name": "Sarah Al-Mansouri",
+        "position": "Environmental Compliance Manager",
+        "company": "Environmental Compliance Center (KSA)",
+        "text": "The remote sensing and satellite monitoring capabilities they provided have revolutionized our environmental tracking. We can now monitor vast areas with precision and generate compliance reports automatically.",
+        "project": "West Upper Egypt Environmental Study"
+      },
+      "2": {
+        "name": "Eng. Mohamed Farid",
+        "position": "Infrastructure Planning Lead",
+        "company": "NUCA",
+        "text": "Their utility network GIS implementation across our new cities is exceptional. The automated QA/QC systems ensure data integrity, and the real-time dashboards give us complete visibility over our infrastructure assets.",
+        "project": "New Obour & Suez Cities Utility Networks"
+      },
+      "3": {
+        "name": "Khalid Al-Zahrani",
+        "position": "Project Manager",
+        "company": "Marafi Company",
+        "text": "The smart reserve monitoring platform with IoT integration exceeded our expectations. The AI-driven conservation analytics help us make data-driven decisions for wildlife protection and habitat management.",
+        "project": "Tuwaik Reserve Smart Monitoring"
+      },
+      "4": {
+        "name": "Dr. Layla Ibrahim",
+        "position": "Spatial Data Analyst",
+        "company": "Golden Beach Village",
+        "text": "Their 3D GIS modeling and terrain analysis were instrumental in our master planning. The visual development simulations helped stakeholders understand the impact of different scenarios before implementation.",
+        "project": "Golden Beach 3D Masterplan"
+      }
+    }
+  },
+  
+  "testimonials": {
+    "badge": "Client Success Stories",
+    "title": "Trusted by <span class='text-blue-600'>Industry Leaders</span>",
+    "description": "See how our geospatial solutions are transforming operations for government entities and private organizations across the Middle East.",
+    "items": {
+      "0": {
+        "name": "Dr. Ahmed Hassan",
+        "position": "GIS Director",
+        "company": "Ministry of Transport",
+        "text": "GeoInformatics transformed our land use planning workflows. Their enterprise GIS solutions reduced our processing time by 60% and enabled real-time decision-making across multiple transport corridors.",
+        "project": "El-Dabaa & Kalabsha Axis Projects"
+      },
+      "1": {
+        "name": "Sarah Al-Mansouri",
+        "position": "Environmental Compliance Manager",
+        "company": "Environmental Compliance Center (KSA)",
+        "text": "The remote sensing and satellite monitoring capabilities they provided have revolutionized our environmental tracking. We can now monitor vast areas with precision and generate compliance reports automatically.",
+        "project": "West Upper Egypt Environmental Study"
+      },
+      "2": {
+        "name": "Eng. Mohamed Farid",
+        "position": "Infrastructure Planning Lead",
+        "company": "NUCA",
+        "text": "Their utility network GIS implementation across our new cities is exceptional. The automated QA/QC systems ensure data integrity, and the real-time dashboards give us complete visibility over our infrastructure assets.",
+        "project": "New Obour & Suez Cities Utility Networks"
+      },
+      "3": {
+        "name": "Khalid Al-Zahrani",
+        "position": "Project Manager",
+        "company": "Marafi Company",
+        "text": "The smart reserve monitoring platform with IoT integration exceeded our expectations. The AI-driven conservation analytics help us make data-driven decisions for wildlife protection and habitat management.",
+        "project": "Tuwaik Reserve Smart Monitoring"
+      },
+      "4": {
+        "name": "Dr. Layla Ibrahim",
+        "position": "Spatial Data Analyst",
+        "company": "Golden Beach Village",
+        "text": "Their 3D GIS modeling and terrain analysis were instrumental in our master planning. The visual development simulations helped stakeholders understand the impact of different scenarios before implementation.",
+        "project": "Golden Beach 3D Masterplan"
+      }
+    }
+  },
+
+
+
+  "partners": {
+    "badge": "Trusted Success Partners",
+    "titlePrefix": "Proud to Serve Our",
+    "titleMain": "Clients & Partners",
+    "description": "We take pride in collaborating with major government entities and leading corporations in the Middle East to turn spatial visions into reality.",
+    "stats": {
+      "projects": "Projects Done",
+      "location": "Headquarters",
+      "since": "Partner Since"
+    },
+    "categories": {
+      "Government": "Government Sector",
+      "Private": "Private Sector",
+      "Education": "Research & Education",
+      "International": "International Orgs"
+    },
+    "list": {
+      "1": {
+        "name": "Ministry of Housing & Utilities",
+        "desc": "A strategic partner in national infrastructure planning and developing road and rail networks using advanced GIS technologies.",
+        "loc": "Cairo, Egypt"
+      },
+      "2": {
+        "name": "New Urban Communities Authority",
+        "desc": "Developing enterprise GIS for smart cities and managing complex utility networks to ensure service sustainability.",
+        "loc": "NAC, Egypt"
+      },
+      "3": {
+        "name": "Environmental Compliance Center",
+        "desc": "Developing environmental monitoring and compliance systems using remote sensing and AI to track environmental changes.",
+        "loc": "Riyadh, KSA"
+      },
+      "4": {
+        "name": "Saudi Aramco",
+        "desc": "Providing integrated solutions for monitoring critical facilities and oil assets using high-precision digital maps and analytics.",
+        "loc": "Dhahran, KSA"
+      },
+      "5": {
+        "name": "Talaat Moustafa Group (TMG)",
+        "desc": "Smart facility management and GIS data integration for the management and operation of major private urban developments.",
+        "loc": "Egypt"
+      },
+      "6": {
+        "name": "Cairo University - Engineering",
+        "desc": "Research partnership and specialized training programs to qualify professionals in digital surveying and geomatics technologies.",
+        "loc": "Giza, Egypt"
+      }
+    },
+    "cta": {
+      "title": "Become Our Next Success Story",
+      "desc": "Join leading organizations leveraging our geospatial solutions to grow their business and optimize operations.",
+      "btn": "Start Your Project Now"
+    }
+  },
+
+  
+  "contact": {
+    "getInTouch": "Get In Touch",
+    "title": "Let’s Map Your",
+    "titleHighlight": "Spatial",
+    "titleEnd": "Future",
+    "description": "Whether you are looking for technical consulting or starting a new project, our experts are ready to transform your data into strategic insights.",
+    "globalHeadquarters": "Global Headquarters",
+    "headquartersAddress": "Giza, Cairo, Egypt",
+    "directEngineeringLine": "Direct Line",
+    "enterpriseInquiries": "Enterprise Inquiries",
+    "fullName": "Full Name",
+    "namePlaceholder": "Enter your name...",
+    "emailAddress": "Email Address",
+    "emailPlaceholder": "example@company.com",
+    "projectSubject": "Project Subject",
+    "projectSubjectPlaceholder": "What's on your mind?",
+    "detailedBrief": "Detailed Brief",
+    "detailedBriefPlaceholder": "Tell us briefly about your project goals...",
+    "sendDigitalBrief": "Send Message",
+    "messageTransmitted": "Message Transmitted!",
+    "common": {
+      "image": "Image"
+    }
+  },
+
+  
+  "clients": {
+    "badge": "Trusted Partners",
+    "title": "Trusted by Industry Leaders",
+    "names": {
+      "Ministry of Transport": "Ministry of Transport",
+      "NUCA": "NUCA",
+      "ECC KSA": "ECC KSA",
+      "Marafi Company": "Marafi Company",
+      "Golden Beach": "Golden Beach",
+      "Regional Universities": "Regional Universities",
+      "Government Entities": "Government Entities",
+      "Private Sector": "Private Sector",
+      "Infrastructure": "Infrastructure",
+      "Smart Cities": "Smart Cities"
+    }
+  },
+
+
+  "AnimatedNumber": {
+    "byTheNumbers": "By The Numbers",
+    "our": "Our",
+    "achievements": "Achievements",
+    "quantifyingImpact": "Quantifying our impact through cutting-edge technology and proven results.",
+    "cta": "Join Our Success Story",
+    "labels": {
+      "projectsCompleted": "Projects Completed",
+      "happyClients": "Happy Clients",
+      "countries": "Countries",
+      "certifications": "Certifications",
+      "clientSatisfaction": "Client Satisfaction",
+      "teamMembers": "Team Members"
+    },
+    "descriptions": {
+      "projects": "Enterprise GIS solutions delivered",
+      "clients": "Organizations served globally",
+      "countries": "International presence",
+      "certifications": "Team certifications earned",
+      "satisfaction": "Average satisfaction rate",
+      "team": "Expert professionals"
+    },
+    "suffixes": {
+      "plus": "+",
+      "percent": "%"
+    }
+  },
+  
+  
+  "training": {
+    "academy": "Engineering Academy",
+    "title": "Specialized",
+    "titleItalic": "GIS Training",
+    "all": "All",
+    "gis": "GIS",
+    "analysis": "Analysis",
+    "automation": "Automation",
+    "webGis": "Web GIS",
+    "startLearning": "Start Learning",
+    "updating": "Course content is currently being updated...",
+    "courses": {
+      "gis": {
+        "title": "GIS Fundamentals",
+        "desc": "Master spatial data architecture, coordinate systems, and cartographic design standards."
+      },
+      "qc": {
+        "title": "QC & Automation",
+        "desc": "Advanced data validation workflows and automated quality control for massive datasets."
+      },
+      "network": {
+        "title": "Network Analysis",
+        "desc": "Complex routing algorithms, accessibility modeling, and service area optimization."
+      },
+      "model": {
+        "title": "ModelBuilder",
+        "desc": "Design and deploy visual geoprocessing models to automate repetitive spatial tasks."
+      },
+      "spatial": {
+        "title": "Spatial Analysis",
+        "desc": "Unlock predictive insights using advanced raster modeling and spatial statistics."
+      },
+      "online": {
+        "title": "ArcGIS Online",
+        "desc": "Build enterprise dashboards, web maps, and interactive stories for cloud deployment."
+      }
+    }
+  },
+
+
+  
+  "agol_course": {
+    "mainTitle": "Comprehensive ArcGIS Online Guide",
+    "intro": "ArcGIS Online is Esri’s cloud-based GIS system that allows you to create, analyze, and share spatial data and maps online.",
+    "sections": {
+      "intro": {
+        "title": "Introduction to ArcGIS Online",
+        "items": [
+          "What is ArcGIS Online?",
+          "Layer Types: Feature, Tile, Map Image, Scene Layers",
+          "Coordinate System: WGS 1984 Web Mercator",
+          "Main Interface: Map Viewer, Content, Groups, Organization"
+        ]
+      },
+      "creatingMaps": {
+        "title": "Creating Maps",
+        "items": [
+          "Create web maps",
+          "Add CSV, Shapefile, GeoJSON",
+          "Symbols & Popups",
+          "Save & Share maps"
+        ]
+      },
+      "analysis": {
+        "title": "Spatial Analysis",
+        "items": [
+          "Buffer",
+          "Intersect",
+          "Overlay",
+          "Hot Spots & Density"
+        ]
+      },
+      "layers": {
+        "title": "Layers & Services",
+        "items": [
+          "Hosted Feature Layers",
+          "Tile Layers",
+          "Sharing & Permissions"
+        ]
+      },
+      "apps": {
+        "title": "Applications",
+        "webAppBuilder": {
+          "title": "Web AppBuilder",
+          "desc": "Create web apps without coding using widgets."
+        },
+        "expBuilder": {
+          "title": "Experience Builder",
+          "desc": "Highly customizable apps with modern UI."
+        },
+        "dashboards": {
+          "title": "Dashboards",
+          "desc": "Real-time monitoring using maps and charts."
+        },
+        "fieldApps": {
+          "title": "Field Apps",
+          "items": ["Survey123", "Field Maps", "QuickCapture", "Workforce"]
+        },
+        "storyMaps": {
+          "title": "StoryMaps & ArcGIS Hub",
+          "desc": "Storytelling, open data portals, and community engagement."
+        }
+      }
+    }
+  },
+
+  
+  "gis_fundamentals": {
+    "courseTitle": "GIS Fundamentals Course",
+    "subTitle": "Introduction to Geographic Information Systems",
+    "about": {
+      "title": "About this Course",
+      "description": "Welcome to the Introduction to Geographic Information Systems (GIS) course! In this course, you'll learn the core concepts of GIS, including spatial data types, coordinate systems, map design, and Geodatabase design. By the end of the course, you will be able to handle different types of spatial data and produce maps professionally."
+    },
+    "goals": {
+      "title": "Goals",
+      "items": [
+        "Discover GIS capabilities",
+        "Manage GIS data efficiently",
+        "Create professional map visualization and layouts"
+      ]
+    },
+    "prerequisite": {
+      "title": "Prerequisite",
+      "noPrereq": "There is no prerequisite for this course."
+    },
+    "toc": {
+      "title": "Table of Content",
+      "sections": [
+        {
+          "header": "1. Introduction to GIS",
+          "items": ["What is GIS?", "GIS history", "GIS components", "Exploring GIS capabilities"]
+        },
+        {
+          "header": "2. GIS Data",
+          "items": ["Spatial data", "Vector data", "Raster data"]
+        },
+        {
+          "header": "3. Exploring Coordinate Systems",
+          "items": ["Introduction to coordinate systems", "How data is represented on a map", "The importance of coordinate systems", "Geographic Coordinate System (GCS)", "Projected Coordinate Systems", "Map projections and distortions", "Examining coordinate systems", "Georeferencing concepts"]
+        },
+        {
+          "header": "4. GIS Software",
+          "items": ["ArcGIS Pro introduction", "ArcGIS Pro basics", "Essential GIS workflows"]
+        },
+        {
+          "header": "5. Data Management and Storage",
+          "items": ["Database vs Geodatabase", "Geodatabase architecture", "Attributes and fields", "Database design", "Editor tracking", "Metadata"]
+        },
+        {
+          "header": "6. Joining and Relating Data",
+          "items": ["Database cardinality", "Join & Relate", "Relationship classes", "Use cases"]
+        },
+        {
+          "header": "7. Selection in GIS",
+          "items": ["Types of selection", "Attribute-based selection", "Spatial-based selection", "Select by location", "Select by attribute (SQL)", "Definition query", "Spatial join"]
+        },
+        {
+          "header": "8. Data Creation and Editing",
+          "items": ["Creating points, lines, and polygons", "Digitizing methods", "Editing features", "Snapping and accuracy"]
+        },
+        {
+          "header": "9. Cartography and Map Design",
+          "items": ["Principles of map design", "Map elements", "Symbology & classification", "Labeling & annotation", "Thematic maps", "Layouts and printing"]
+        },
+        {
+          "header": "Emerging Trends in GIS",
+          "items": ["AI & Machine Learning in GIS", "Big Data integration", "Cloud Computing", "IoT and GIS", "Smart Cities", "3D GIS & Augmented Reality"]
+        }
+      ]
+    }
+  },
+
+
+  "model_builder": {
+    "title": "ModelBuilder",
+    "description": "Automate ArcGIS analysis workflows with geoprocessing models. Learn to create, validate, and share models, perform batch processing using iterators, and execute conditional workflows using If-Then-Else logic.",
+    "goals": {
+      "title": "Goals:",
+      "items": [
+        "Create a new geoprocessing model.",
+        "Validate a model to ensure proper execution.",
+        "Set model parameters for flexibility.",
+        "Perform batch processing using iterators.",
+        "Implement conditional branching in a model.",
+        "Embed an existing model inside another."
+      ]
+    },
+    "prerequisites": {
+      "title": "Prerequisites:",
+      "content": "This course is aimed at users with prior ArcGIS Pro experience who wish to perform batch geoprocessing using ModelBuilder."
+    },
+    "content": {
+      "title": "Content:",
+      "items": [
+        "Finding the Best Paths.",
+        "Getting Started with Geoprocessing.",
+        "Building Geoprocessing Models Using ArcGIS Pro.",
+        "An overview of ModelBuilder.",
+        "Batch processing using model iterators.",
+        "ModelBuilder utility tools.",
+        "Advanced modelling techniques.",
+        "ModelBuilder By If-Then-Else Logic.",
+        "Create Network_By ModelBuilder From A To Z."
+      ]
+    }
+  },
+  
+  
+  "network_analysis": {
+    "title": "Network Analysis",
+    "description": "One of the first steps for transportation network analysis projects is to create the data modeling infrastructure. Learn the basic concepts of network data modeling in ArcGIS and how to use the ArcGIS Network Analyst extension to create a network dataset. Exercises can be completed with ArcGIS Pro.",
+    "goals": {
+      "title": "Goals:",
+      "items": [
+        "Organize the source data for a network dataset.",
+        "Create a network dataset.",
+        "Ensure network elements are properly connected and network attributes are established."
+      ]
+    },
+    "prerequisites": {
+      "title": "Prerequisites:",
+      "content": "This course is aimed at those who have prior ArcGIS Pro experience."
+    },
+    "content": {
+      "title": "Content:",
+      "items": [
+        "Finding the Best Paths",
+        "Preparing for Network Analysis",
+        "Configure a Network Dataset in ArcGIS Pro",
+        "Creating Optimized Routes Using ArcGIS Pro",
+        "Creating an Origin-Destination Cost Matrix in ArcGIS Pro",
+        "Finding the Closest Facilities Using ArcGIS Pro",
+        "Generating Service Areas Using ArcGIS Pro",
+        "Finding the Optimal Location of Facilities Using ArcGIS Pro",
+        "Creating a Vehicle routing problem in ArcGIS Pro"
+      ]
+    }
+  },
+  "stats": {
+    "yearsExperience": "Years of Experience",
+    "projectsDelivered": "Projects Delivered",
+    "gisTechnologies": "GIS Technologies",
+    "clientSatisfaction": "Client Satisfaction"
+  },
+
+  
+
+  "qc_automation": {
+    "title": "QC & Automation in GIS",
+    "subTitle": "Data Quality Control and Automation using ArcGIS Pro",
+    "about": {
+      "title": "About this Course",
+      "description": "This course focuses on ensuring that GIS data is clean, accurate, and ready for use. Using ArcGIS Pro, you will explore manual, semi-automated, and fully automated quality control techniques. The course also introduces automation using Python and ModelBuilder to build efficient QC workflows."
+    },
+    "goals": {
+      "title": "Course Goals",
+      "items": [
+        "Understand why data quality is critical in GIS.",
+        "Apply manual QC methods to identify and fix errors.",
+        "Use ArcGIS Pro built-in tools for automated QC.",
+        "Build a complete QC workflow from start to finish."
+      ]
+    },
+    "prerequisite": {
+      "title": "Prerequisite",
+      "content": "GIS Fundamentals Course"
+    },
+    "toc": {
+      "title": "Table of Content",
+      "sections": [
+        {
+          "header": "1. Introduction to Data Quality in GIS",
+          "items": ["Importance of QC", "Common data quality issues", "ArcGIS Pro QC capabilities", "Manual, Semi-Automated, and Automated QC"]
+        },
+        {
+          "header": "2. Manual QC Techniques",
+          "items": ["Visual inspection techniques", "Manual attribute filtering", "Editing geometry and attributes"]
+        },
+        {
+          "header": "3. Semi-Automated QC Techniques",
+          "items": ["Attribute Rules", "Topology rules and validation", "Common topological errors", "Data Reviewer checks"]
+        },
+        {
+          "header": "4. Automated QC Techniques",
+          "items": ["Introduction to arcpy for QC", "Python scripts for validation", "Batch processing validation", "ModelBuilder automation"]
+        },
+        {
+          "header": "5. Best Practices & Case Studies",
+          "items": ["Creating a QC plan", "Real-world QC implementation examples"]
+        },
+        {
+          "header": "6. Automation",
+          "items": ["Attribute Rules automation", "ModelBuilder workflows", "Python scripting", "Automation in cartography"]
+        }
+      ]
+    }
+  },
+  
+  
+  "spatial_analysis": {
+    "title": "Spatial Analysis in ArcGIS Pro",
+    "subTitle": "Advanced spatial analysis techniques for real-world decision making",
+    "description": {
+      "title": "Course Description",
+      "content": "This course introduces GIS professionals and analysts to spatial analysis techniques using ArcGIS Pro. Participants will learn how to derive insights, patterns, and decisions from spatial data by applying a wide range of analytical methods on vector, raster, 3D, temporal, and network datasets."
+    },
+    "objectives": {
+      "title": "Course Objectives",
+      "items": [
+        "Understand the fundamental types of spatial analysis.",
+        "Apply ArcGIS Pro tools to solve spatial problems.",
+        "Execute proximity, overlay, 3D, temporal, statistical, and network analyses.",
+        "Design and perform real-world analytical scenarios."
+      ]
+    },
+    "prerequisites": {
+      "title": "Prerequisites",
+      "items": [
+        "Basic knowledge of GIS concepts.",
+        "Familiarity with ArcGIS Pro interface and geoprocessing tools."
+      ]
+    },
+    "modules": {
+      "title": "Course Modules",
+      "items": [
+        {
+          "title": "Module 1: Introduction to Spatial Analysis",
+          "list": [
+            "What is spatial analysis?",
+            "Spatial vs non-spatial analysis",
+            "Vector and raster data models",
+            "Types of spatial analysis in ArcGIS Pro",
+            "Analysis extensions and geoprocessing tools"
+          ]
+        },
+        {
+          "title": "Module 2: Overlay Analysis",
+          "list": [
+            "Intersect, Union, Identity, Erase",
+            "Symmetrical Difference and Spatial Join",
+            "Overlay applications in land use and hazard analysis",
+            "Hands-on: Identify schools inside flood zones"
+          ]
+        },
+        {
+          "title": "Module 3: Proximity Analysis",
+          "list": [
+            "Buffer and Multiple Ring Buffer",
+            "Near and Point Distance",
+            "Euclidean and Cost Distance",
+            "Hands-on: Identify buildings within service distances"
+          ]
+        },
+        {
+          "title": "Module 4: 3D Analysis",
+          "list": [
+            "Surface analysis: Hillshade, Slope, Aspect",
+            "Viewshed and Line of Sight",
+            "Cut/Fill and volume estimation",
+            "3D visualization for planning and engineering"
+          ]
+        },
+        {
+          "title": "Module 5: Network Analysis",
+          "list": [
+            "Routing and Closest Facility",
+            "Service Area and OD Cost Matrix",
+            "Vehicle Routing and Location-Allocation",
+            "Hands-on: Emergency routing scenarios"
+          ]
+        },
+        {
+          "title": "Module 6: Temporal Analysis",
+          "list": [
+            "Time-enabled layers",
+            "Time slider and animations",
+            "Change detection",
+            "Urban growth and environmental monitoring"
+          ]
+        },
+        {
+          "title": "Module 7: Spatial Statistical Analysis",
+          "list": [
+            "Mean Center and Standard Distance",
+            "Hot Spot Analysis (Gi*)",
+            "Cluster and Outlier Analysis",
+            "Moran’s I and Kernel Density",
+            "Regression and spatial relationships"
+          ]
+        }
+      ]
+    },
+    "finalProject": {
+      "title": "Final Project",
+      "content": "Participants will complete a comprehensive project integrating at least three spatial analysis techniques such as overlay, proximity, network, or spatial statistics. The project includes maps, workflows, and analytical conclusions."
+    },
+    "deliverables": {
+      "title": "Course Deliverables",
+      "items": [
+        "Course workbook (PDF)",
+        "Exercise datasets (File Geodatabase)",
+        "PowerPoint slide decks",
+        "Instructor notes and workflow guides",
+        "Final project rubric and evaluation form"
+      ]
+    }
+  },
+  
+  "newsletter": {
+    "stayUpdated": "Stay Updated with Latest",
+    "geospatialInsights": "Geospatial Insights",
+    "description": "Join our newsletter to get the latest GIS trends, exclusive case studies, and technology updates delivered directly to your inbox.",
+    "enterBusinessEmail": "Enter business email...",
+    "subscribe": "Subscribe",
+    "subscribing": "Subscribing...",
+    "noSpam": "We respect your privacy. Unsubscribe at any time.",
+    "successfullySubscribed": "Successfully Subscribed!",
+    "thankYouMessage": "Thank you for joining! You will soon receive our best spatial content.",
+    "subscribeAnotherEmail": "Subscribe another email",
+    "industryInsights": "Industry Insights",
+    "industryInsightsDesc": "Reports on the latest global GIS trends.",
+    "trainingUpdates": "Training Updates",
+    "trainingUpdatesDesc": "Be the first to know about our new courses.",
+    "caseStudies": "Case Studies",
+    "caseStudiesDesc": "Real-world success stories from the field."
+  },
+"footer": {
+    "readyToScale": "Ready to scale your data?",
+    "spatialIntelligence": "Spatial Intelligence",
+    "joinOrganizations": "Join leading organizations that rely on us for location-based decision making.",
+    "contactSales": "Contact Sales",
+    "businessEmail": "Business Email",
+    "tagline": "Empowering organizations through advanced GIS solutions and spatial analytics to drive innovation.",
+    "headquarters": "Headquarters",
+    "gizaCairoEgypt": "Giza, Cairo, Egypt",
+    "clickGoogleMaps": "Click to view on Google Maps",
+    "emailInquiry": "For general inquiries",
+    "international": "International",
+    "systemsActive": "Systems fully active",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies",
+    "columns": {
+      "platform": "Platform",
+      "resources": "Resources",
+      "connect": "Connect & Location",
+      "links": {
+        "enterpriseSdi": "Enterprise SDI",
+        "webGis": "Web GIS Solutions",
+        "geoAi": "GeoAI Analytics",
+        "team": "Our Team",
+        "testimonials": "Testimonials",
+        "partners": "Partners",
+        "faq": "FAQ"
+      }
+    }
+  }
+}

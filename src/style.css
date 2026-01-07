@@ -1,0 +1,280 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================
+   GLOBAL BASE
+===================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: white;
+  color: #1f2937;
+  font-family: Inter, system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.dark body {
+  background: #0b1120;
+  color: #e5e7eb;
+}
+
+/* =====================================================
+   TYPOGRAPHY
+===================================================== */
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+p {
+  color: #4b5563;
+}
+
+.dark p {
+  color: #9ca3af;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.btn-primary {
+  background: #1e88e5;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.6rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(30, 136, 229, 0.4);
+}
+
+.btn-outline {
+  border: 2px solid #1e88e5;
+  color: #1e88e5;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.6rem;
+  transition: all 0.3s;
+}
+
+.btn-outline:hover {
+  background: #1e88e5;
+  color: white;
+}
+
+/* =====================================================
+   SECTIONS
+===================================================== */
+
+.section {
+  padding: 6rem 1.5rem;
+  position: relative;
+}
+
+.section-gray {
+  background: #f9fafb;
+}
+
+.dark .section-gray {
+  background: #111827;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #e3f2fd,
+    #ffffff,
+    #bbdefb
+  );
+}
+
+.dark .hero-bg {
+  background: linear-gradient(
+    135deg,
+    #0b1120,
+    #111827,
+    #1f2937
+  );
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.dark .navbar {
+  background: rgba(17, 24, 39, 0.7);
+  border-color: #1f2937;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #374151;
+  transition: color 0.3s;
+}
+
+.dark .nav-link {
+  color: #d1d5db;
+}
+
+.nav-link:hover {
+  color: #1e88e5;
+}
+
+/* =====================================================
+   CARDS (SERVICES / PROJECTS)
+===================================================== */
+
+.card {
+  background: white;
+  border-radius: 1.2rem;
+  padding: 2rem;
+  border: 1px solid #e5e7eb;
+  transition: all 0.4s;
+}
+
+.dark .card {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================================================
+   BADGES
+===================================================== */
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  background: rgba(30, 136, 229, 0.15);
+  color: #1e88e5;
+}
+
+/* =====================================================
+   GALLERY
+===================================================== */
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.2rem;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  transition: transform 0.7s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.12);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.4s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e88e5;
+  border-radius: 10px;
+}
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
